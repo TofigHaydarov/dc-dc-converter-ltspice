@@ -1,0 +1,15 @@
+# LTspice Simulation Outputs & Temporary Files
+*.raw
+*.op.raw
+*.log
+*.net
+*.fft
+*.plt~
+*.asc~
+*.asy~
+
+# Operating System & Editor Files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
