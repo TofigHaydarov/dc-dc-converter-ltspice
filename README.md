@@ -87,14 +87,14 @@ This repository contains transient circuit simulations and performance analyses 
 ## 🖼️ Waveforms & Visuals
 
 ### Buck Converter
-![Buck Converter Schematic](buck-converter/waveforms/Buck_schematic.png)
-![Buck Output Voltage](buck-converter/waveforms/Buck_Voltage_graphic.png)
-![Buck Inductor Current](buck-converter/waveforms/Buck_Current_graphic.png)
+![Buck Converter Schematic](Buck_converter/waveforms/Buck_schematic.png)
+![Buck Output Voltage](Buck_converter/waveforms/Buck_Voltage_graphic.png)
+![Buck Inductor Current](Buck_converter/waveforms/Buck_Current_graphic.png)
 
 ### Boost Converter
-![Boost Converter Schematic](boost-converter/waveforms/Boost_schematic.png)
-![Boost Output Voltage](boost-converter/waveforms/Boost_Voltage_graphic.png)
-![Boost Inductor Current](boost-converter/waveforms/Boost_Current_graphic.png)
+![Boost Converter Schematic](Boost_converter/waveforms/Boost_schematic.png)
+![Boost Output Voltage](Boost_converter/waveforms/Boost_Voltage_graphic.png)
+![Boost Inductor Current](Boost_converter/waveforms/Boost_Current_graphic.png)
 
 ---
 
